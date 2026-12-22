@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Pedro Teles! 👋
 
-<!--
-**PedroTeles07/PedroTeles07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a technology enthusiast passionate about programming, software development, and problem-solving. I enjoy learning how things work, exploring new technologies, and turning ideas into practical solutions.
 
-Here are some ideas to get you started:
+I'm currently building my skills with a focus on Backend Development and Software Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What am I working on?
+
+- Improving my C# and Object-Oriented Programming skills.
+- Exploring Backend Development and the .NET ecosystem.
+- Building personal and academic projects.
+
+## What tools do I use?
+
+C#, Python, JavaScript, HTML5, CSS3, PostgreSQL, Git, GitHub and VS Code.
+
+## How can you contact me?
+
+- [LinkedIn](https://www.linkedin.com/in/pedro-teles-1b03a03bb/)
+- [GitHub](https://github.com/PedroTeles07)
+
+---
+
+*Always learning, building, and improving.* 
